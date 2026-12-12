@@ -1,1 +1,15 @@
-# Claude-Code-in-Action
+# Claude Code in Action 学習ノート
+
+Claude Academy「実践Claude Code(Claude Code in Action)」(日本語版)の学習記録。
+
+- コース(日本語): https://academy.claude.com/ja/courses/claude-code-in-action
+- コース(英語): https://academy.claude.com/courses/claude-code-in-action
+- 凡例: 「ページの内容」はコースの記載、「【補足】」は学習者と Claude の整理で、公式の記載ではない
+- 注意: コース教材(zip・ノートブック等)は置かない。APIキーも置かない
+- 日本語版と英語版の差は、レッスンごとに確認し、違いがあるときだけノートに記録する
+
+## 索引
+
+| セクション | レッスン | ファイル |
+|---|---|---|
+| 01 作業を操作する | L01 長時間セッションを操縦する | `notes/01_steer-the-work/L01_steering-long-sessions.md` |
