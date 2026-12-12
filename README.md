@@ -13,3 +13,4 @@ Claude Academy「実践Claude Code(Claude Code in Action)」(日本語版)の学
 | セクション | レッスン | ファイル |
 |---|---|---|
 | 01 作業を操作する | L01 長時間セッションを操縦する | `notes/01_steer-the-work/L01_steering-long-sessions.md` |
+| 02 Claudeを設定する | L02 Claudeが実際に従うCLAUDE.mdの書き方 | `notes/02_configure-claude/L02_a-claude-md-that-follows.md` |
