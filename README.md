@@ -20,3 +20,4 @@ Claude Academy「実践Claude Code(Claude Code in Action)」(日本語版)の学
 | 03 繰り返しの作業を自動化する | L06 スケジュールタスクとヘッドレス | `notes/03_automate-repeat-work/L06_scheduled-tasks-and-headless.md` |
 | 03 繰り返しの作業を自動化する | L07 GitHub Actionsとコードレビュー | `notes/03_automate-repeat-work/L07_github-actions-and-code-review.md` |
 | 04 検証して共有する | L08 信頼する:無人実行の検証 | `notes/04_verify-and-share/L08_trust-it-verifying-unsupervised-runs.md` |
+| 04 検証して共有する | L09 プラグイン | `notes/04_verify-and-share/L09_plugins.md` |
